@@ -1,0 +1,87 @@
+{
+ "ball_ap": {
+  "classical (colour+motion)": {
+   "ap50": 0.6186168690351397,
+   "ap_center": 0.6313357908530199,
+   "ap50_med_view": 0.6827120747066887,
+   "ap_center_med_view": 0.6786382666676454
+  },
+  "3rd-party basketball YOLOv8 (avishah3)": {
+   "ap50": 0.7124599857290115,
+   "ap_center": 0.71506406120377,
+   "ap50_med_view": 0.7489329286612916,
+   "ap_center_med_view": 0.75011413760289
+  },
+  "COCO YOLOv8n, 'sports ball' (cls 32)": {
+   "ap50": 0.22243219260845795,
+   "ap_center": 0.2247602256648348,
+   "ap50_med_view": 0.23744538711643975,
+   "ap_center_med_view": 0.23878812606729077
+  },
+  "COCO YOLOv8n, 'sports ball' or 'frisbee' (post hoc)": {
+   "ap50": 0.3971930773866922,
+   "ap_center": 0.3990414285750795,
+   "ap50_med_view": 0.42316343031073267,
+   "ap_center_med_view": 0.42695737905734293
+  },
+  "ours: YOLOv8n COCO -> synthetic fine-tune": {
+   "ap50": 0.9460060716121093,
+   "ap_center": 0.9490261292835511,
+   "ap50_med_view": 0.9689387677939247,
+   "ap_center_med_view": 0.9709461244989854
+  }
+ },
+ "size_bias": {
+  "classical (colour+motion)": {
+   "n": 2531,
+   "median": 0.23543902697428276,
+   "q25": 0.1692066430749215,
+   "q75": 0.2531407485297881
+  },
+  "3rd-party basketball YOLOv8 (avishah3)": {
+   "n": 2377,
+   "median": 0.012775885878755666,
+   "q25": -0.00987812971479296,
+   "q75": 0.032697206595476036
+  },
+  "COCO YOLOv8n, 'sports ball' (cls 32)": {
+   "n": 999,
+   "median": 0.05467656537187038,
+   "q25": 0.03079913699658854,
+   "q75": 0.0692621357671438
+  },
+  "COCO YOLOv8n, 'sports ball' or 'frisbee' (post hoc)": {
+   "n": 1565,
+   "median": 0.058974460223010006,
+   "q25": 0.04182985745020029,
+   "q75": 0.07113394145175511
+  },
+  "ours: YOLOv8n COCO -> synthetic fine-tune": {
+   "n": 2888,
+   "median": -0.042224873312953826,
+   "q25": -0.06905554752742929,
+   "q75": -0.019695810418014437
+  }
+ },
+ "rim_ap": {
+  "3rd-party basketball YOLOv8 (avishah3)": {
+   "ap50": 0.0,
+   "ap_center": 0.7145313567748178
+  },
+  "ours: YOLOv8n COCO -> synthetic fine-tune": {
+   "ap50": 0.9964604542671509,
+   "ap_center": 0.9978514526564916
+  }
+ },
+ "seconds_per_frame": {
+  "basketball": 0.9686968179977122,
+  "coco": 1.2941581703925393,
+  "finetuned": 0.9321597273072655
+ },
+ "release_ms_abs_median": {
+  "gtkp": "23.2",
+  "posenet": "20.4",
+  "posefree": "22.6"
+ },
+ "pose_any_person_median": "0.018"
+}

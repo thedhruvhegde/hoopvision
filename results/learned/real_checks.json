@@ -1,0 +1,401 @@
+{
+ "deepsportradar": {
+  "image": "deepsport_utilities tests/input_imgs/game_94132_frame_idx_0.png (1920x1080)",
+  "provided_camera": {
+   "f_px": 1247.1017116172616,
+   "center_m": [
+    15.05,
+    12.45,
+    5.61
+   ],
+   "height_m": 5.609999990158592,
+   "dist_to_rim_m": 19.699464086037548
+  },
+  "frame_conversion_check_px": 0.165788887631926,
+  "calib_classical_backboard": {
+   "f_err_pct": 9906.063582278814,
+   "center_err_m": 1076.0032738745083,
+   "rot_err_deg": 117.98771637280454,
+   "plausible": false,
+   "reproj_rmse_px": 0.1631157164842218,
+   "keypoint_err_px_vs_provided": 1131.1741610567688
+  },
+  "board_keypoints_projected_px": [
+   [
+    47.3,
+    205.9
+   ],
+   [
+    -62.6,
+    221.4
+   ],
+   [
+    -39.1,
+    304.1
+   ],
+   [
+    66.2,
+    280.9
+   ],
+   [
+    23.0,
+    243.9
+   ],
+   [
+    -15.1,
+    250.6
+   ],
+   [
+    -4.8,
+    288.2
+   ],
+   [
+    32.5,
+    280.3
+   ]
+  ],
+  "calib_oracle_board_keypoints": [
+   {
+    "sigma_px": 0.0,
+    "n": 1,
+    "abs_f_err_pct_med": 2.470080895378146e-06,
+    "center_err_m_med": 6.145144836824592e-07,
+    "rot_err_deg_med": 0.0
+   },
+   {
+    "sigma_px": 0.5,
+    "n": 20,
+    "abs_f_err_pct_med": 5.213755221659744,
+    "center_err_m_med": 0.7598365103975762,
+    "rot_err_deg_med": 2.7595504268350175
+   },
+   {
+    "sigma_px": 1.0,
+    "n": 20,
+    "abs_f_err_pct_med": 10.511031731930863,
+    "center_err_m_med": 1.5217622015499381,
+    "rot_err_deg_med": 5.4919719184095666
+   },
+   {
+    "sigma_px": 2.0,
+    "n": 20,
+    "abs_f_err_pct_med": 48.543115964026825,
+    "center_err_m_med": 5.927850045736797,
+    "rot_err_deg_med": 17.881817621034394
+   }
+  ],
+  "court_lines": {
+   "near sideline": {
+    "ridge_points": 49,
+    "inliers": 49,
+    "provided_calib_to_measured_line_px": {
+     "median": 0.83,
+     "max": 2.14
+    }
+   },
+   "far sideline": {
+    "ridge_points": 64,
+    "inliers": 37,
+    "provided_calib_to_measured_line_px": {
+     "median": 0.71,
+     "max": 0.82
+    }
+   },
+   "halfway line": {
+    "ridge_points": 99,
+    "inliers": 96,
+    "provided_calib_to_measured_line_px": {
+     "median": 0.28,
+     "max": 0.32
+    }
+   },
+   "left baseline": {
+    "ridge_points": 48,
+    "inliers": 44,
+    "provided_calib_to_measured_line_px": {
+     "median": 1.66,
+     "max": 2.51
+    }
+   },
+   "right baseline": {
+    "ridge_points": 17,
+    "inliers": 16,
+    "provided_calib_to_measured_line_px": {
+     "median": 1.31,
+     "max": 1.36
+    }
+   }
+  },
+  "floor_points": {
+   "n": 6,
+   "names": [
+    "near sideline x halfway line",
+    "far sideline x halfway line",
+    "near sideline x left baseline",
+    "far sideline x left baseline",
+    "near sideline x right baseline",
+    "far sideline x right baseline"
+   ],
+   "img": [
+    [
+     1016.5,
+     895.1
+    ],
+    [
+     1031.8,
+     390.4
+    ],
+    [
+     -772.3,
+     825.3
+    ],
+    [
+     297.1,
+     379.4
+    ],
+    [
+     3144.4,
+     978.1
+    ],
+    [
+     1819.7,
+     402.2
+    ]
+   ]
+  },
+  "calib_floor_lines": {
+   "f_err_pct": -0.054819528738692114,
+   "center_err_m": 0.05705432921713969,
+   "rot_err_deg": 0.10115009570085351,
+   "f_iac_px": 1246.4180563360608,
+   "reproj_rmse_px": 1.091829880900137,
+   "camera": {
+    "f_px": 1246.4180563360608,
+    "center_m": [
+     15.0,
+     12.436,
+     5.585
+    ],
+    "height_m": 5.5853453498682715,
+    "dist_to_rim_m": 19.649732495569573
+   },
+   "abs_f_err_pct_with_1px_noise_median": 0.11068405455650909
+  },
+  "pose_people_detected": 9,
+  "balls": [
+   {
+    "model": "basketball",
+    "uv": [
+     80.2,
+     244.4
+    ],
+    "d_px": 19.2,
+    "score": 0.65,
+    "depth_m": 15.44,
+    "height_m": 3.55,
+    "dist_to_left_rim_m": 0.8
+   },
+   {
+    "model": "basketball",
+    "uv": [
+     1718.2,
+     354.8
+    ],
+    "d_px": 18.5,
+    "score": 0.29,
+    "depth_m": 16.07,
+    "height_m": 2.13,
+    "dist_to_left_rim_m": 21.3
+   },
+   {
+    "model": "coco",
+    "uv": [
+     312.4,
+     422.1
+    ],
+    "d_px": 11.1,
+    "score": 0.19,
+    "depth_m": 26.8,
+    "height_m": -1.54,
+    "dist_to_left_rim_m": 11.42
+   },
+   {
+    "model": "coco",
+    "uv": [
+     1719.0,
+     354.7
+    ],
+    "d_px": 18.7,
+    "score": 0.14,
+    "depth_m": 15.84,
+    "height_m": 2.19,
+    "dist_to_left_rim_m": 21.17
+   },
+   {
+    "model": "coco",
+    "uv": [
+     78.8,
+     242.4
+    ],
+    "d_px": 20.8,
+    "score": 0.12,
+    "depth_m": 14.3,
+    "height_m": 3.72,
+    "dist_to_left_rim_m": 1.97
+   },
+   {
+    "model": "finetuned",
+    "uv": [
+     976.9,
+     339.8
+    ],
+    "d_px": 6.6,
+    "score": 0.47,
+    "depth_m": 45.27,
+    "height_m": -3.67,
+    "dist_to_left_rim_m": 32.25
+   },
+   {
+    "model": "finetuned",
+    "uv": [
+     273.9,
+     334.4
+    ],
+    "d_px": 5.8,
+    "score": 0.39,
+    "depth_m": 51.14,
+    "height_m": -4.67,
+    "dist_to_left_rim_m": 39.53
+   },
+   {
+    "model": "finetuned",
+    "uv": [
+     460.4,
+     335.5
+    ],
+    "d_px": 32.6,
+    "score": 0.28,
+    "depth_m": 9.11,
+    "height_m": 3.77,
+    "dist_to_left_rim_m": 10.38
+   },
+   {
+    "model": "finetuned",
+    "uv": [
+     570.2,
+     45.2
+    ],
+    "d_px": 7.4,
+    "score": 0.25,
+    "depth_m": 39.97,
+    "height_m": 6.24,
+    "dist_to_left_rim_m": 27.42
+   },
+   {
+    "model": "finetuned",
+    "uv": [
+     1145.5,
+     332.1
+    ],
+    "d_px": 7.2,
+    "score": 0.23,
+    "depth_m": 41.06,
+    "height_m": -2.57,
+    "dist_to_left_rim_m": 31.13,
+    "held_by_person": true,
+    "horizontal_dist_to_holder_feet_m": 21.09,
+    "depth_if_at_holder_m": 20.76,
+    "implied_d_px_at_holder": 14.3
+   }
+  ]
+ },
+ "video": {
+  "video": "avishah3/video_test_5.mp4",
+  "fps": 29.97002997002997,
+  "frames": 3378,
+  "sampled_every": 10,
+  "n_sampled": 338,
+  "ball_frame_rate": {
+   "basketball": 0.41420118343195267,
+   "coco": 0.11834319526627218,
+   "finetuned": 0.9940828402366864
+  },
+  "rim_frame_rate": {
+   "basketball": 0.9763313609467456,
+   "coco": 0.0,
+   "finetuned": 1.0
+  },
+  "pose_any_person_rate": 1.0,
+  "arms_up_events": 18,
+  "shots": [
+   {
+    "event_frame": 190,
+    "window": [
+     146,
+     219
+    ],
+    "ball_found_frac": 0.384,
+    "shooter_found_frac": 0.836,
+    "release_frame": 194.6,
+    "side": "r",
+    "elbow_at_release": 140.44,
+    "knee_at_release": 170.4,
+    "elbow_ang_vel": 224.69,
+    "knee_ang_vel": 7.26,
+    "knee_min": 124.22,
+    "dip_to_release_s": 0.29
+   },
+   {
+    "event_frame": 520,
+    "window": [
+     476,
+     549
+    ],
+    "ball_found_frac": 0.37,
+    "shooter_found_frac": 0.932,
+    "release_frame": 517.1,
+    "side": "r",
+    "elbow_at_release": 137.66,
+    "knee_at_release": 168.75,
+    "elbow_ang_vel": -24.7,
+    "knee_ang_vel": 12.93,
+    "knee_min": 112.72,
+    "dip_to_release_s": 1.1
+   },
+   {
+    "event_frame": 760,
+    "window": [
+     716,
+     789
+    ],
+    "ball_found_frac": 0.493,
+    "shooter_found_frac": 0.986,
+    "release_frame": 761.1,
+    "side": "r",
+    "elbow_at_release": 133.86,
+    "knee_at_release": 170.04,
+    "elbow_ang_vel": 26.24,
+    "knee_ang_vel": -11.43,
+    "knee_min": 126.52,
+    "dip_to_release_s": 0.44
+   },
+   {
+    "event_frame": 1230,
+    "window": [
+     1186,
+     1259
+    ],
+    "ball_found_frac": 0.548,
+    "shooter_found_frac": 0.959,
+    "release_frame": 1223.6,
+    "side": "l",
+    "elbow_at_release": 120.55,
+    "knee_at_release": 165.52,
+    "elbow_ang_vel": 55.69,
+    "knee_ang_vel": 13.59,
+    "knee_min": 131.33,
+    "dip_to_release_s": 0.22
+   }
+  ]
+ }
+}
