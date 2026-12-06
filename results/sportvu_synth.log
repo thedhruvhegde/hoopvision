@@ -1,0 +1,4 @@
+| shooter | n | FG% | AUC loc. | AUC loc.+traj. | DeLong p | Brier loc. | Brier loc.+traj. | LRT G (p) |
+|---|---|---|---|---|---|---|---|---|
+| synthetic high-arc | 294 | 71.4 | 0.664 | 0.904 | 9.3e-11 | 0.1924 | 0.1020 | 171.1 (4.2e-35) |
+| synthetic flat | 280 | 51.1 | 0.608 | 0.923 | 7.5e-20 | 0.2434 | 0.1110 | 193.2 (8e-40) |
