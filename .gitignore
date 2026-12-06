@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Raw data and videos (download separately; see README)
+/data/
+/runs/
+*.mp4
+*.mov
+*.avi
+
+# Large or regenerated experiment outputs
+results/**/records.json
+results/**/*.pkl
+results/**/*.md
+results/league/shots.csv.gz
+*.pt
+
+# Presentation build
+presentation/node_modules/
+presentation/package-lock.json
+presentation/*.pptx
+presentation/*.theme.json
+presentation/fonts/
+presentation/qa*/
