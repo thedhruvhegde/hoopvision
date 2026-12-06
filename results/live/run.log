@@ -1,0 +1,31 @@
+Durant: 367 shots, 36 games; per-axis noise sigma (MAD) = [2.04 2.11 2.89] cm (plain SD [2.86 3.02 3.96] cm)
+  q= 0.00: mean NIS/dof = 1.122, median NIS/chi2-median = 1.026, gate rejections = 5.31%
+  q= 0.05: mean NIS/dof = 0.813, median NIS/chi2-median = 0.670, gate rejections = 4.53%
+  q= 0.10: mean NIS/dof = 0.775, median NIS/chi2-median = 0.621, gate rejections = 4.28%
+  q= 0.20: mean NIS/dof = 0.740, median NIS/chi2-median = 0.577, gate rejections = 3.95%
+  q= 0.50: mean NIS/dof = 0.684, median NIS/chi2-median = 0.518, gate rejections = 3.61%
+  q= 1.00: mean NIS/dof = 0.643, median NIS/chi2-median = 0.486, gate rejections = 3.22%
+  chosen q = 0.0 m^2/s^3 (median NIS ratio closest to 1)
+Durant streaming done in 174 s
+  synthetic pilot q= 0.00: mean NIS/dof = 1.655, median ratio = 1.715, rejections 4.30%, entry error 7.1 cm
+  synthetic pilot q= 0.02: mean NIS/dof = 1.572, median ratio = 1.617, rejections 4.24%, entry error 12.3 cm
+  synthetic pilot q= 0.10: mean NIS/dof = 1.546, median ratio = 1.609, rejections 3.82%, entry error 14.5 cm
+  synthetic pilot q= 0.50: mean NIS/dof = 1.510, median ratio = 1.549, rejections 3.09%, entry error 17.7 cm
+  chosen q = 0.0
+Synthetic: 588 shots from 20 sessions in 420 s
+durant: calibration rows = 9447, lambdas = [10.0, 10.0, 1.0, 10.0, 10.0]
+synthetic: calibration rows = 27782, lambdas = [10.0, 10.0, 10.0, 10.0, 10.0]
+synthetic NEES (6 dof): {'est': {'mean': 440.2737787823548, 'median': 154.79549811813305, 'frac_in_99': 0.07717226981498812}, 'oracle': {'mean': 8.146860446446892, 'median': 6.13091219724132, 'frac_in_99': 0.9019332541311157}}
+latency benchmark: durant median 1.93 ms, synthetic median 1.75 ms, load (7.6318359375, 8.01611328125, 8.40087890625)
+done
+durant: calibration rows = 9447, lambdas = [10.0, 10.0, 1.0, 10.0, 10.0]
+synthetic: calibration rows = 27782, lambdas = [10.0, 10.0, 10.0, 10.0, 10.0]
+synthetic NEES (6 dof): {'est': {'mean': 440.2737787823548, 'median': 154.79549811813305, 'frac_in_99': 0.07717226981498812}, 'oracle': {'mean': 8.146860446446892, 'median': 6.13091219724132, 'frac_in_99': 0.9019332541311157}}
+leak check: {'post_made': 0.36627906976744184, 'post_missed': 0.046153846153846156, 'auc_post': 0.6522212283840191, 'auc_full': 0.9052176505664877, 'auc_trunc': 0.903726893261777}
+latency benchmark: durant median 1.65 ms, synthetic median 1.91 ms, load (4.9306640625, 6.8125, 7.88671875)
+durant: calibration rows = 9447, lambdas = [10.0, 10.0, 1.0, 10.0, 10.0]
+synthetic: calibration rows = 27782, lambdas = [10.0, 10.0, 10.0, 10.0, 10.0]
+synthetic NEES (6 dof): {'est': {'mean': 440.2737787823548, 'median': 154.79549811813305, 'frac_in_99': 0.07717226981498812}, 'oracle': {'mean': 8.146860446446892, 'median': 6.13091219724132, 'frac_in_99': 0.9019332541311157}}
+leak check: {'post_made': 0.36627906976744184, 'post_missed': 0.046153846153846156, 'auc_post': 0.6522212283840191, 'auc_full': 0.9052176505664877, 'auc_trunc': 0.903726893261777}
+latency benchmark: durant median 1.75 ms, synthetic median 1.68 ms, load (4.744140625, 6.15380859375, 7.501953125)
+done
