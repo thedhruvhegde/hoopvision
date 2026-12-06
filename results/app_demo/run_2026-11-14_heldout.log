@@ -1,0 +1,22 @@
+[hoopvision] results/app_demo/session_heldout.mp4: 1280x720 @ 60.0 fps, ~3107 frames
+[hoopvision] calibration (auto-backboard+focal-prior): f = 867 px, camera at [-10.06, 2.74, 1.08] m, reprojection 0.03 px, plausible = True
+[hoopvision] 10 shot attempts found in 3107 frames (22 s)
+[hoopvision] analysed 10/10 shots (28 s)
+[hoopvision] stored session 3 with 10 shots in results/app_demo/shots.db
+[hoopvision] session report: results/app_demo/session_2026-11-14_heldout.html
+segmentation: recall 1.00 (10/10), precision 1.00 (10/10)
+outcome label accuracy 0.70 on 10 labelled (0 unknown); confusion {'made_as_made': 3, 'made_as_missed': 1, 'missed_as_made': 2, 'missed_as_missed': 4}
+pre-rim P(make) Brier 0.300
+analysis runtime 4.9 s/shot
+metric errors (estimate - truth):
+  release_height  median |err|    4.29 cm   mean  +11.01  rmse   21.11  (n=10)
+  release_speed   median |err|    0.12 m/s  mean   -0.26  rmse    0.42  (n=10)
+  release_angle   median |err|    1.19 deg  mean   -1.54  rmse    2.70  (n=10)
+  entry_angle     median |err|    0.34 deg  mean   -0.77  rmse    1.78  (n=10)
+  depth_err       median |err|    9.01 cm   mean   -0.45  rmse   14.72  (n=10)
+  lateral_err     median |err|    9.47 cm   mean  -13.49  rmse   17.70  (n=10)
+  apex            median |err|    2.91 cm   mean   -3.72  rmse    4.46  (n=10)
+  shot_distance   median |err|   11.03 cm   mean  -15.33  rmse   21.73  (n=10)
+  release_time    median |err|    7.68 ms   mean  +25.21  rmse   45.01  (n=10)
+  pos             median |err|   11.65 cm   mean  +17.52  rmse   22.99  (n=10)
+[hoopvision] time: background 4.6 s, calibration 3.9 s, segmentation 22.4 s, shots 28.4 s (4.9 s/shot), total 59.3 s
