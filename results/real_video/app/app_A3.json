@@ -1,0 +1,56 @@
+{
+ "fps": 30.0,
+ "windows": [
+  {
+   "index": 0,
+   "start": 21,
+   "stop": 85,
+   "first_air": 35,
+   "last_air": 66,
+   "n_obs": 30,
+   "min_rim_dist": 0.25533844728580235,
+   "curvature": 907.6415573757322,
+   "meta": {
+    "resid_px": 0.3683053907464142
+   }
+  }
+ ],
+ "shots": [
+  {
+   "shot_index": 0,
+   "start_frame": 21,
+   "stop_frame": 85,
+   "ok": false,
+   "error": "too few tracked flight frames",
+   "release_frame": NaN,
+   "release_time": NaN,
+   "release_x": NaN,
+   "release_y": NaN,
+   "release_height": NaN,
+   "release_speed": NaN,
+   "release_angle": NaN,
+   "shot_distance": NaN,
+   "zone": "",
+   "apex": NaN,
+   "entry_angle": NaN,
+   "entry_speed": NaN,
+   "depth_err": NaN,
+   "lateral_err": NaN,
+   "entry_offset": NaN,
+   "reaches_rim": false,
+   "p_make": NaN,
+   "pred_lead_s": NaN,
+   "pred_entry_angle": NaN,
+   "pred_depth_err": NaN,
+   "pred_lateral_err": NaN,
+   "outcome": "unknown",
+   "outcome_conf": 0.0,
+   "outcome_method": "",
+   "reproj_rmse": NaN,
+   "n_tracked": 38,
+   "view_angle": NaN,
+   "runtime_s": 1.9731299877166748,
+   "details": {}
+  }
+ ]
+}

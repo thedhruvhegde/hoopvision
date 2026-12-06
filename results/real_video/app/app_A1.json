@@ -1,0 +1,236 @@
+{
+ "fps": 30.0,
+ "windows": [
+  {
+   "index": 0,
+   "start": 15,
+   "stop": 107,
+   "first_air": 29,
+   "last_air": 88,
+   "n_obs": 48,
+   "min_rim_dist": 0.1977240547837763,
+   "curvature": 1136.7419744418419,
+   "meta": {
+    "resid_px": 0.4102284173367181
+   }
+  },
+  {
+   "index": 1,
+   "start": 121,
+   "stop": 210,
+   "first_air": 135,
+   "last_air": 191,
+   "n_obs": 51,
+   "min_rim_dist": 0.060154577516612885,
+   "curvature": 1062.891905918684,
+   "meta": {
+    "resid_px": 0.3262872669999055
+   }
+  },
+  {
+   "index": 2,
+   "start": 331,
+   "stop": 395,
+   "first_air": 345,
+   "last_air": 376,
+   "n_obs": 29,
+   "min_rim_dist": 0.10690401153980425,
+   "curvature": 1030.3731399209605,
+   "meta": {
+    "resid_px": 0.3813008139221239
+   }
+  },
+  {
+   "index": 3,
+   "start": 431,
+   "stop": 498,
+   "first_air": 445,
+   "last_air": 479,
+   "n_obs": 30,
+   "min_rim_dist": 0.03738223116387302,
+   "curvature": 1058.6912945222277,
+   "meta": {
+    "resid_px": 0.41643337066022923
+   }
+  }
+ ],
+ "shots": [
+  {
+   "shot_index": 0,
+   "start_frame": 15,
+   "stop_frame": 107,
+   "ok": false,
+   "error": "too few tracked flight frames",
+   "release_frame": NaN,
+   "release_time": NaN,
+   "release_x": NaN,
+   "release_y": NaN,
+   "release_height": NaN,
+   "release_speed": NaN,
+   "release_angle": NaN,
+   "shot_distance": NaN,
+   "zone": "",
+   "apex": NaN,
+   "entry_angle": NaN,
+   "entry_speed": NaN,
+   "depth_err": NaN,
+   "lateral_err": NaN,
+   "entry_offset": NaN,
+   "reaches_rim": false,
+   "p_make": NaN,
+   "pred_lead_s": NaN,
+   "pred_entry_angle": NaN,
+   "pred_depth_err": NaN,
+   "pred_lateral_err": NaN,
+   "outcome": "unknown",
+   "outcome_conf": 0.0,
+   "outcome_method": "",
+   "reproj_rmse": NaN,
+   "n_tracked": 36,
+   "view_angle": NaN,
+   "runtime_s": 4.66388201713562,
+   "details": {}
+  },
+  {
+   "shot_index": 1,
+   "start_frame": 121,
+   "stop_frame": 210,
+   "ok": true,
+   "error": "",
+   "release_frame": 135.0,
+   "release_time": 4.5,
+   "release_x": 17.162882859182716,
+   "release_y": 2.9810318088822605,
+   "release_height": -4.217984355771227,
+   "release_speed": 14.467146236909556,
+   "release_angle": 35.24981375071283,
+   "shot_distance": 17.41984783755575,
+   "zone": "three left corner",
+   "apex": -1.1144610554620429,
+   "entry_angle": NaN,
+   "entry_speed": NaN,
+   "depth_err": NaN,
+   "lateral_err": NaN,
+   "entry_offset": NaN,
+   "reaches_rim": false,
+   "p_make": 0.0,
+   "pred_lead_s": NaN,
+   "pred_entry_angle": NaN,
+   "pred_depth_err": NaN,
+   "pred_lateral_err": NaN,
+   "outcome": "missed",
+   "outcome_conf": 0.9,
+   "outcome_method": "geometry",
+   "reproj_rmse": 2.3855872136904894,
+   "n_tracked": 67,
+   "view_angle": 47.62661498472774,
+   "runtime_s": 10.11247181892395,
+   "details": {
+    "release_passes_s": [
+     0.4666666666666667,
+     0.4666666666666667
+    ],
+    "outcome": {
+     "geometry": {
+      "reason": "never descends through the rim plane"
+     },
+     "image": {}
+    }
+   }
+  },
+  {
+   "shot_index": 2,
+   "start_frame": 331,
+   "stop_frame": 395,
+   "ok": true,
+   "error": "",
+   "release_frame": 345.0,
+   "release_time": 11.5,
+   "release_x": 20.917606978034136,
+   "release_y": 1.618740888404771,
+   "release_height": -3.8116707565659658,
+   "release_speed": 15.854076118328646,
+   "release_angle": 35.489352418044874,
+   "shot_distance": 20.98014784865197,
+   "zone": "three left corner",
+   "apex": -0.130994743740112,
+   "entry_angle": NaN,
+   "entry_speed": NaN,
+   "depth_err": NaN,
+   "lateral_err": NaN,
+   "entry_offset": NaN,
+   "reaches_rim": false,
+   "p_make": 0.0,
+   "pred_lead_s": NaN,
+   "pred_entry_angle": NaN,
+   "pred_depth_err": NaN,
+   "pred_lateral_err": NaN,
+   "outcome": "missed",
+   "outcome_conf": 0.9,
+   "outcome_method": "geometry",
+   "reproj_rmse": 2.29835103294746,
+   "n_tracked": 36,
+   "view_angle": 42.19827992135283,
+   "runtime_s": 6.92175817489624,
+   "details": {
+    "release_passes_s": [
+     0.4666666666666667,
+     0.4666666666666667
+    ],
+    "outcome": {
+     "geometry": {
+      "reason": "never descends through the rim plane"
+     },
+     "image": {}
+    }
+   }
+  },
+  {
+   "shot_index": 3,
+   "start_frame": 431,
+   "stop_frame": 498,
+   "ok": true,
+   "error": "",
+   "release_frame": 445.0,
+   "release_time": 14.833333333333334,
+   "release_x": -33.274167861217585,
+   "release_y": 7.0001061308215045,
+   "release_height": 0.04927757696307873,
+   "release_speed": 166.32216767365983,
+   "release_angle": 0.4463505481610196,
+   "shot_distance": 34.00252538708338,
+   "zone": "three right corner",
+   "apex": 0.1169568122133017,
+   "entry_angle": NaN,
+   "entry_speed": NaN,
+   "depth_err": NaN,
+   "lateral_err": NaN,
+   "entry_offset": NaN,
+   "reaches_rim": false,
+   "p_make": 0.0,
+   "pred_lead_s": NaN,
+   "pred_entry_angle": NaN,
+   "pred_depth_err": NaN,
+   "pred_lateral_err": NaN,
+   "outcome": "missed",
+   "outcome_conf": 0.9,
+   "outcome_method": "geometry",
+   "reproj_rmse": 3.194025990100333,
+   "n_tracked": 39,
+   "view_angle": 25.892734673576157,
+   "runtime_s": 7.021531820297241,
+   "details": {
+    "release_passes_s": [
+     0.4666666666666667,
+     0.4666666666666667
+    ],
+    "outcome": {
+     "geometry": {
+      "reason": "never descends through the rim plane"
+     },
+     "image": {}
+    }
+   }
+  }
+ ]
+}

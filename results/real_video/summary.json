@@ -1,0 +1,160 @@
+{
+ "n_shots": 23,
+ "n_ok": 23,
+ "n_make": 14,
+ "n_miss": 9,
+ "auc_p": 0.8095238095238095,
+ "auc_p_ci": [
+  0.5982099089635854,
+  0.962544642857143
+ ],
+ "auc_neg_offset": 0.8174603174603174,
+ "auc_neg_offset_ci": [
+  0.6153846153846154,
+  0.9621753246753249
+ ],
+ "acc_p05": 0.391304347826087,
+ "acc_loo_threshold_p": 0.7391304347826086,
+ "acc_loo_threshold_offset": 0.5217391304347826,
+ "acc_majority": 0.6086956521739131,
+ "app_label_acc": 0.5217391304347826,
+ "app_label_confusion": {
+  "make->made": 3,
+  "make->missed": 11,
+  "miss->made": 0,
+  "miss->missed": 9
+ },
+ "image_passage_only_acc": 0.9130434782608695,
+ "image_passage_only_confusion": {
+  "make->made": 12,
+  "make->missed": 2,
+  "miss->made": 0,
+  "miss->missed": 9
+ },
+ "g_free": {
+  "median": 10.273794297288386,
+  "iqr": [
+   10.131749740670594,
+   10.437410559446803
+  ],
+  "mean": 10.246667194166548,
+  "sd": 0.4197374783742312
+ },
+ "g_free_excl_A1_3": 10.299543536577236,
+ "a_tilt_median_deg": 2.9111722713091823,
+ "scale_ratio_median": 0.9717448793989001,
+ "reproj_rmse_median": 0.6543679009201868,
+ "n_pose_release": 19,
+ "pose_release_height": {
+  "median": 2.3075420960979707,
+  "min": 2.147413768940571,
+  "max": 2.4012684130495043
+ },
+ "pose_release_speed": {
+  "median": 7.616542120200847,
+  "min": 7.45351307758051,
+  "max": 8.408783831544977
+ },
+ "pose_release_angle": {
+  "median": 52.05852320281539,
+  "min": 48.853866804853894,
+  "max": 55.7096736968576
+ },
+ "pose_shot_distance": {
+  "median": 4.4683398539414325,
+  "min": 4.302051079123844,
+  "max": 4.804880471574929
+ },
+ "entry_angle_median": 46.10818702825393,
+ "offset_median_make": 0.1963604508664048,
+ "offset_median_miss": 0.3227742572302622,
+ "pred_lead_median_s": 0.2892297346209045,
+ "sensitivity": {
+  "W170": {
+   "n": 23,
+   "auc_p": 0.8095238095238095,
+   "auc_neg_offset": 0.8174603174603174,
+   "g_median": 10.273794297288386,
+   "offset_med_make": 0.1963604508664048,
+   "offset_med_miss": 0.3227742572302622,
+   "entry_angle_med": 46.10818702825393,
+   "app_release_speed_med": 6.856113403417004,
+   "shot_distance_med": 4.119170517384785
+  },
+  "f26": {
+   "n": 23,
+   "auc_p": 0.7936507936507936,
+   "auc_neg_offset": 0.7857142857142857,
+   "g_median": 10.272949091503992,
+   "offset_med_make": 0.2848292263796426,
+   "offset_med_miss": 0.41077847844268683,
+   "entry_angle_med": 46.559942221264144,
+   "app_release_speed_med": 6.972985825452593,
+   "shot_distance_med": 4.040132951774331
+  },
+  "f26m10": {
+   "n": 23,
+   "auc_p": 0.7976190476190477,
+   "auc_neg_offset": 0.7698412698412699,
+   "g_median": 10.308101939000686,
+   "offset_med_make": 0.2866624293703304,
+   "offset_med_miss": 0.41288388468132425,
+   "entry_angle_med": 47.051140273892386,
+   "app_release_speed_med": 6.941661079313765,
+   "shot_distance_med": 4.0407298034653865
+  },
+  "f26p10": {
+   "n": 23,
+   "auc_p": 0.8015873015873016,
+   "auc_neg_offset": 0.753968253968254,
+   "g_median": 10.274071308069239,
+   "offset_med_make": 0.25874669551365903,
+   "offset_med_miss": 0.36926303895371043,
+   "entry_angle_med": 46.4589365716705,
+   "app_release_speed_med": 6.967808196212451,
+   "shot_distance_med": 4.063453476352985
+  },
+  "free": {
+   "n": 23,
+   "auc_p": 0.7936507936507936,
+   "auc_neg_offset": 0.7857142857142857,
+   "g_median": 10.272940650817057,
+   "offset_med_make": 0.2787885878673874,
+   "offset_med_miss": 0.41436365772984424,
+   "entry_angle_med": 46.56547372321362,
+   "app_release_speed_med": 6.975976420326895,
+   "shot_distance_med": 4.039554732370935
+  }
+ },
+ "focal_pm10_median_range": {
+  "entry_angle": 0.6894210592622585,
+  "entry_offset": 0.04362084572761382,
+  "release_speed": 0.0880899645137978,
+  "shot_distance": 0.06517785351188499
+ },
+ "outcome_ablation_per_shot": {
+  "A1#1": false,
+  "A1#2": false,
+  "A1#3": false,
+  "A1#4": true,
+  "A1#5": true,
+  "A2#1": false,
+  "A2#2": false,
+  "A2#3": true,
+  "A2#4": true,
+  "A2#5": true,
+  "A3#1": true,
+  "B#1": true,
+  "B#2": true,
+  "B#3": false,
+  "B#4": false,
+  "B#5": false,
+  "B#6": false,
+  "B#7": true,
+  "B#8": true,
+  "C#1": true,
+  "C#2": false,
+  "C#3": true,
+  "C#4": false
+ }
+}

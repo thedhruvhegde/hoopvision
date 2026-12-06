@@ -1,0 +1,151 @@
+{
+ "_doc": "Make/miss labels assigned by visual inspection of the frames around and after the rim (2x zoom strips, every 3rd frame). rim_frame = approximate frame index (in the clip) when the ball first reaches the rim. Labels were made BEFORE looking at any pipeline prediction; for A1/A2 they agree with the counts in the source file names (two_score_three_miss, three_score_two_miss).",
+ "A1": [
+  {
+   "shot": 1,
+   "rim_frame": 60,
+   "label": "miss",
+   "note": "hits the board/back rim, bounces up and away to the left"
+  },
+  {
+   "shot": 2,
+   "rim_frame": 162,
+   "label": "miss",
+   "note": "lands on the front-left of the rim, rolls ~0.8 s, drops off outside to the left"
+  },
+  {
+   "shot": 3,
+   "rim_frame": 271,
+   "label": "miss",
+   "note": "hits the back of the rim, bounces back toward the shooter"
+  },
+  {
+   "shot": 4,
+   "rim_frame": 371,
+   "label": "make",
+   "note": "through the net (frames 373-385)"
+  },
+  {
+   "shot": 5,
+   "rim_frame": 470,
+   "label": "make",
+   "note": "through the net (frames 473-482)"
+  }
+ ],
+ "A2": [
+  {
+   "shot": 1,
+   "rim_frame": 27,
+   "label": "miss",
+   "note": "hits the top of the board/rim, bounces up and away"
+  },
+  {
+   "shot": 2,
+   "rim_frame": 142,
+   "label": "miss",
+   "note": "lands on the front of the rim, rolls left, drops off outside"
+  },
+  {
+   "shot": 3,
+   "rim_frame": 194,
+   "label": "make",
+   "note": "through the net (195-198)"
+  },
+  {
+   "shot": 4,
+   "rim_frame": 262,
+   "label": "make",
+   "note": "through the net (263-266)"
+  },
+  {
+   "shot": 5,
+   "rim_frame": 345,
+   "label": "make",
+   "note": "through the net (346-350)"
+  }
+ ],
+ "A3": [
+  {
+   "shot": 1,
+   "rim_frame": 63,
+   "label": "make",
+   "note": "rolls in, then descends slowly through the net (66-90)"
+  }
+ ],
+ "B": [
+  {
+   "shot": 1,
+   "rim_frame": 43,
+   "label": "make",
+   "note": "through the net (46-61)"
+  },
+  {
+   "shot": 2,
+   "rim_frame": 145,
+   "label": "make",
+   "note": "net strings in front of the ball 144-152, exits the net bottom-left (checked frame by frame at 4x)"
+  },
+  {
+   "shot": 3,
+   "rim_frame": 230,
+   "label": "make",
+   "note": "in the net 230-242, drops out 245"
+  },
+  {
+   "shot": 4,
+   "rim_frame": 318,
+   "label": "make",
+   "note": "in the net 318-324, drops out 327"
+  },
+  {
+   "shot": 5,
+   "rim_frame": 410,
+   "label": "miss",
+   "note": "hits back rim/board, bounces up and away"
+  },
+  {
+   "shot": 6,
+   "rim_frame": 504,
+   "label": "miss",
+   "note": "hits the rim, bounces up and away to the left"
+  },
+  {
+   "shot": 7,
+   "rim_frame": 598,
+   "label": "make",
+   "note": "in the net 597-603 (strings over the ball), exits bottom 606"
+  },
+  {
+   "shot": 8,
+   "rim_frame": 695,
+   "label": "make",
+   "note": "in the net 696-703"
+  }
+ ],
+ "C": [
+  {
+   "shot": 1,
+   "rim_frame": 49,
+   "label": "make",
+   "note": "in the net 50-56, exits 59"
+  },
+  {
+   "shot": 2,
+   "rim_frame": 131,
+   "label": "miss",
+   "note": "hits the board above the square, bounces up and away"
+  },
+  {
+   "shot": 3,
+   "rim_frame": 230,
+   "label": "make",
+   "note": "in the net 229-232, exits 235"
+  },
+  {
+   "shot": 4,
+   "rim_frame": 307,
+   "label": "miss",
+   "note": "hits the board/rim, bounces away to the right"
+  }
+ ]
+}
