@@ -1,0 +1,23 @@
+views: 40; detected: 39
+all 8 keypoints < 1 px: 18/40;  < 2 px: 24/40;  < 5 px: 27/40
+per-keypoint error percentiles (px) 50/75/90/95: 0.61, 1.09, 5.69, 27.30
+plausible calibrations: 34/40; accurate (|f|<5%, centre<50cm): 23/40
+median |f err| 3.09 %, median centre err 22.4 cm
+mean detect time 0.34 s
+failures (seed, obliquity deg, board width px, max kp err / error):
+  101: obl 79, w 56px, max 10.0px per-kp [0.3, 1.0, 10.0, 9.8, 3.9, 8.2, 2.9, 6.2]
+  102: obl 77, w 101px, max 79.5px per-kp [5.6, 79.5, 4.1, 50.3, 4.6, 28.2, 5.2, 24.2]
+  104: obl 48, w 176px, max 4.6px per-kp [0.7, 0.8, 0.8, 0.3, 4.5, 4.3, 4.1, 4.6]
+  108: obl 77, w 50px, RuntimeError('backboard not found')
+  110: obl 71, w 84px, max 4.2px per-kp [0.7, 0.7, 0.4, 0.1, 4.2, 4.1, 1.2, 0.1]
+  116: obl 78, w 65px, max 46.2px per-kp [46.2, 4.8, 29.9, 5.3, 17.1, 3.8, 14.4, 3.7]
+  118: obl 36, w 238px, max 7.0px per-kp [0.6, 0.7, 0.7, 0.2, 3.7, 7.0, 2.9, 4.4]
+  120: obl 64, w 145px, max 16.8px per-kp [0.3, 0.9, 0.7, 0.5, 16.8, 0.9, 0.3, 3.3]
+  122: obl 47, w 186px, max 6.0px per-kp [0.4, 1.0, 0.6, 0.6, 4.8, 4.3, 6.0, 2.9]
+  123: obl 71, w 82px, max 5.2px per-kp [0.6, 1.0, 0.5, 0.6, 4.7, 5.2, 1.9, 0.7]
+  129: obl 77, w 107px, max 85.2px per-kp [85.2, 4.5, 84.2, 26.6, 17.8, 10.8, 53.5, 32.4]
+  132: obl 79, w 45px, max 28.1px per-kp [2.6, 28.1, 0.9, 0.4, 5.5, 7.8, 2.6, 2.7]
+  134: obl 77, w 84px, max 5.7px per-kp [0.3, 1.1, 4.6, 3.3, 5.4, 5.7, 1.3, 2.5]
+  135: obl 74, w 86px, max 74.1px per-kp [74.1, 4.0, 61.9, 22.2, 74.1, 54.7, 66.3, 67.0]
+  136: obl 38, w 173px, max 5.4px per-kp [0.4, 0.9, 0.6, 0.3, 5.4, 3.6, 4.4, 3.6]
+  137: obl 31, w 158px, max 2.3px per-kp [0.7, 0.7, 0.6, 0.4, 0.3, 0.5, 2.3, 1.7]

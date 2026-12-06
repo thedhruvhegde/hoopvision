@@ -1,0 +1,32 @@
+# Rendered-video evaluation (full vision stack)
+
+16 shots x 2 phones, 60 fps, 1280x720, runtime 202 s.
+
+## Calibration from pixels (classical backboard keypoints + RANSAC/PnP/LM + rim)
+* plausible calibrations: 22/32 views; accurate (|f err| < 5 %, centre < 50 cm): 16/32
+* among plausible: median |f err| 3.48 %, median centre error 20.53 cm
+
+## Ball detection and tracking (phones A and B pooled)
+| metric | value |
+|---|---|
+| AP @ IoU 0.5 | 0.70 |
+| AP @ centre < 0.25 D | 0.70 |
+| track error, Kalman (px, median) | 0.35 |
+| track error, no Kalman (px, median) | 0.36 |
+| gross errors > 10 px, Kalman / no Kalman | 0.00 / 0.13 |
+| flight coverage, Kalman / no Kalman | 0.99 / 1.00 |
+| release-time error from pose (ms, median) | 18.14 |
+
+## Single-view 3-D (phone A, prediction 0.2 s before the rim)
+| metric | median |
+|---|---|
+| 3-D error vs TRUE trajectory (cm) | 11.47 |
+| entry-point error (cm) | 12.30 |
+| entry-angle error (deg, abs) | 0.23 |
+| two-view pseudo-GT error vs truth (cm) | 2.70 |
+| single-view error measured against pseudo-GT (cm) | 10.91 |
+
+The last two rows validate the proposal's protocol: the triangulated second-phone
+"pseudo ground truth" is itself only as good as the two calibrations, so its error
+must be well below the single-view error for it to be a meaningful reference.
+

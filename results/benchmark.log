@@ -1,0 +1,46 @@
+# Synthetic benchmark
+
+16 sessions x 25 evaluated shots (+6 calibration shots per session), seed 2026.
+Predictions use only frames ending 0.20 s (online rule) before the ball reaches the rim
+(achieved: median 0.210 s before the rim). Release-time error from pose: median 18.7 ms.
+Runtime 505 s.
+
+## Camera calibration (per session)
+
+| camera | |f err| (%) median | centre err (cm) median |
+|---|---|---|
+| no_refine | 5.44 | 114.9 |
+| full | 1.24 | 13.6 |
+| ba | 1.27 | 14.9 |
+
+## 3-D trajectory and entry accuracy (ablations)
+
+| variant | n ok | 3-D pos. err (cm), median [IQR] | |entry-point err| (cm) | |entry-angle err| (deg) | fail |
+|---|---|---|---|---|---|
+| full | 398 | 6.95 [3.88, 10.40] | 6.59 [3.06, 13.24] | 0.36 [0.12, 1.06] | 0 |
+| full_ba | 398 | 6.55 [3.89, 10.93] | 6.58 [3.09, 13.40] | 0.35 [0.13, 1.07] | 0 |
+| no_drag | 398 | 11.70 [7.95, 16.75] | 26.77 [16.95, 38.86] | 1.57 [0.73, 2.47] | 0 |
+| no_gravity | 398 | 12.08 [8.34, 19.09] | 41.65 [20.91, 79.31] | 5.46 [1.99, 12.31] | 0 |
+| no_size | 398 | 9.47 [5.30, 21.08] | 9.51 [4.11, 24.33] | 0.42 [0.14, 1.26] | 0 |
+| no_refine | 398 | 25.55 [12.45, 49.10] | 21.41 [10.31, 49.25] | 1.17 [0.42, 3.08] | 0 |
+
+`full`: gravity-fixed RANSAC + LM with drag ODE and size cue; `full_ba`: same with the session
+bundle-adjusted camera; `no_drag`: parabola only; `no_gravity`: per-frame depth from apparent size and a free
+quadratic; `no_size`: no apparent-diameter cue; `no_refine`: homography-only calibration.
+
+## Make / miss prediction (from the `full` estimates)
+
+| model | accuracy | AUC [95% cluster-bootstrap CI] | Brier | Brier skill | ECE |
+|---|---|---|---|---|---|
+| physics rule (disc) | 0.597 | 0.622 [0.578, 0.661] | 0.4030 | -0.635 | 0.403 |
+| physics P(make) (Monte-Carlo) | 0.511 | 0.750 [0.713, 0.784] | 0.3314 | -0.344 | 0.344 |
+| location only (LR) | 0.670 | 0.728 [0.697, 0.766] | 0.2099 | 0.148 | 0.037 |
+| trajectory features (LR) | 0.768 | 0.837 [0.808, 0.866] | 0.1607 | 0.348 | 0.032 |
+| location + trajectory (LR) | 0.768 | 0.836 [0.810, 0.864] | 0.1611 | 0.347 | 0.038 |
+
+DeLong test, location+trajectory vs location only: dAUC = 0.108 (SE 0.022), z = 4.87, p = 1.1e-06.
+Likelihood-ratio test for adding the 10 trajectory terms: G = 113.1, p = 1.3e-19.
+n = 397 shots, base rate 0.559, 16 sessions (leave-one-session-out).
+
+Figures: `figures/entry_error_by_variant.png`, `figures/reliability.png`, `figures/uncertainty_calibration.png`.
+

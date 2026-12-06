@@ -1,0 +1,7 @@
+Dev set (seeds 100-139, one rendered frame each, shooter present)
+all views              v1: n=40  all-kp<1px 18  <2px 24  max-err median   1.05px  accurate calib 23
+                       v2: n=40  all-kp<1px 33  <2px 40  max-err median   0.89px  accurate calib 40
+obliquity > 70 deg     v1: n=10  all-kp<1px  0  <2px  0  max-err median  37.17px  accurate calib  0
+                       v2: n=10  all-kp<1px  7  <2px 10  max-err median   0.91px  accurate calib 10
+obliquity <= 70 deg    v1: n=30  all-kp<1px 18  <2px 24  max-err median   0.91px  accurate calib 23
+                       v2: n=30  all-kp<1px 26  <2px 30  max-err median   0.85px  accurate calib 30

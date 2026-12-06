@@ -1,0 +1,7 @@
+views: 40; detected: 40
+all 8 keypoints < 1 px: 31/40;  < 2 px: 40/40;  < 5 px: 40/40
+per-keypoint error percentiles (px) 50/75/90/95: 0.42, 0.58, 0.77, 0.94
+plausible calibrations: 40/40; accurate (|f|<5%, centre<50cm): 39/40
+median |f err| 0.87 %, median centre err 4.9 cm
+mean detect time 1.25 s
+failures (seed, obliquity deg, board width px, max kp err / error):
