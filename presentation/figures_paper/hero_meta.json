@@ -1,0 +1,15 @@
+{
+ "seed": 0,
+ "made": false,
+ "p_make": 0.195,
+ "entry_angle": 50.241368182647044,
+ "true_entry_angle": 49.97399503015027,
+ "entry_err_cm": 3.7161409803272565,
+ "release_speed": 7.366983721817388,
+ "release_angle": 55.107993580770135,
+ "cutoff_before_rim_s": 0.1918611709679876,
+ "blur_frame": 36,
+ "d_est": 19.16960090421242,
+ "d_true": 18.855292591617292,
+ "blur_px": 5.428220696845175
+}

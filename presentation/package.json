@@ -1,0 +1,12 @@
+{
+  "name": "hoopvision-slides",
+  "private": true,
+  "description": "Builds the HoopVision EECS 442 presentation deck",
+  "scripts": {
+    "build": "node build_deck.js && python3 fix_fonts.py HoopVision_EECS442.pptx"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.35.6"
+  }
+}
